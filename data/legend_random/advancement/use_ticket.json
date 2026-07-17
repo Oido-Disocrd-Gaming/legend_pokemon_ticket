@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "used_ticket": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:nether_star"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "legend_random:use_ticket"
+  }
+}

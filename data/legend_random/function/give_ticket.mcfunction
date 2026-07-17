@@ -1,0 +1,1 @@
+give @s nether_star[custom_name='{"text":"[전설 포켓몬 소환권]","color":"yellow","bold":true}',lore=['{"text":"우클릭 시 전설 포켓몬 중 1마리를 획득합니다.","color":"gray"}'],custom_data={summon_ticket:1},food={nutrition:0,saturation:0.0f,can_always_eat:true,eat_seconds:0.05f}] 1
